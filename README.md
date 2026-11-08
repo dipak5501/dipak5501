@@ -54,6 +54,12 @@ I ship production systems under real constraints — enterprise KYC, location-aw
 | [Harborbrief (LocalPulse)](https://dipak5501.github.io/localpulse/) | Living place brief — weather, wiki, neighborhood access + community pulses · Next.js, Leaflet, Google/OSM APIs |
 | [clearinstall](https://github.com/dipak5501/clearinstall) | Local-first lockfile / install-surface security auditor |
 | [keepcut](https://github.com/dipak5501/keepcut) | Privacy-first subscription auditor from bank CSVs in-browser |
+| [paydesk](https://github.com/dipak5501/paydesk) | USDC accounts payable — policy, approval, Solana devnet settlement |
+| [paperroom](https://github.com/dipak5501/paperroom) | Browser studio for stickers, pins, cards, tags, and box dielines |
+| [resume-agent](https://github.com/dipak5501/resume-agent) | Job description → ATS-scored one-page résumé PDF |
+| [secure-code-lens](https://github.com/dipak5501/secure-code-lens) | Real-time codebase security scanner with suggested fixes |
+| [PDF metadata cleaner](https://github.com/dipak5501/water-mark-remover) | Local cleaner for AI and provenance metadata in PDFs |
+| [Daily App Hub](https://github.com/dipak5501/daily-app-hub) | Index for the local apps: codeclip, wiki, music, crypto, artists, fresh-roles |
 
 ### Stack
 `TypeScript` `React` `Next.js` `Java` `Spring Boot` `Python` `SQL` `Spark` `Databricks` `AWS` `Azure` `Docker` `PlantUML` `LLMs`
