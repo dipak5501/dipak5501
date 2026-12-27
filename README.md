@@ -31,7 +31,7 @@ I ship production systems under real constraints — enterprise KYC, location-aw
 - **LTIMindtree GenAI Certificate** · Dec 2023
 
 ### Highlights
-- **M.S. Thesis (CSULB)** — *Automated UML Dataset Generation from Natural-Language Requirements with Multimodal Verification* · **[Thesis page](https://dipak5501.github.io/thesis.html)** · **[Live app]([https://superior-fighters-sarah-say.trycloudflare.com](https://collecting-oval-tested-declare.trycloudflare.com/))**
+- **M.S. Thesis (CSULB)** — *Automated UML Dataset Generation from Natural-Language Requirements with Multimodal Verification* · **[Thesis page](https://dipak5501.github.io/thesis.html)** · **[Live app]([[https://superior-fighters-sarah-say.trycloudflare.com](https://collecting-oval-tested-declare.trycloudflare.com/](https://protein-lone-verified-stainless.trycloudflare.com/)))**
 - **Research** — ICSOFT 2026 self-adaptive systems paper · [Google Scholar](https://scholar.google.com/citations?user=p94PqbsAAAAJ&hl=en)
 
 ### Find me on the web
